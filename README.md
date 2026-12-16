@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.43.0-pilot/Keesa-2.43.0-Steady-Currents-pilot.apk"><img alt="Download Keesa 2.43.0 APK" src="https://img.shields.io/badge/Download_APK-2.43.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.43.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Steady_Currents-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.44.0-pilot/Keesa-2.44.0-Clear-Passage-pilot.apk"><img alt="Download Keesa 2.44.0 APK" src="https://img.shields.io/badge/Download_APK-2.44.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.44.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Clear_Passage-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,15 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Steady Currents  ·  2.43.0
+### Clear Passage  ·  2.44.0
+
+> **Find a payment**　Tap the magnifying glass on Home. Combine a title with an account, category or beneficiary name. Archived results carry a label.
+>
+> **Find a feature**　Search for a page, setting or FAQ guide. Personal and Together stay separate, and All labels each record by owner.
+>
+> **Open Ledger actions**　Tap the three dots on an avatar. Tap the title to see the transaction itself.
+
+#### Also in Steady Currents  ·  2.43.0
 
 > **Follow an update**　Watch for a wave while Keesa checks or verifies the release. The percentage measures downloaded bytes. When Android requests confirmation, follow the installer prompt.
 >
@@ -143,7 +151,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.43.0-pilot/Keesa-2.43.0-Steady-Currents-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.44.0-pilot/Keesa-2.44.0-Clear-Passage-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
