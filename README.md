@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.42.3-pilot/Keesa-2.42.3-Harbour-Guard-pilot.apk"><img alt="Download Keesa 2.42.3 APK" src="https://img.shields.io/badge/Download_APK-2.42.3-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.42.3-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Harbour_Guard-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.43.0-pilot/Keesa-2.43.0-Steady-Currents-pilot.apk"><img alt="Download Keesa 2.43.0 APK" src="https://img.shields.io/badge/Download_APK-2.43.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.43.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Steady_Currents-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,15 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Harbour Guard  ·  2.42.3
+### Steady Currents  ·  2.43.0
+
+> **Follow an update**　Watch for a wave while Keesa checks or verifies the release. The percentage measures downloaded bytes. When Android requests confirmation, follow the installer prompt.
+>
+> **Living Themes**　The wallpaper and card clocks carry fractional frame time forward on high-refresh screens. Palm Canopy reuses its leaf artwork.
+>
+> **Spending Compass**　Report preparation focuses on the dates you’re comparing and the current budget month.
+
+#### Also in Harbour Guard  ·  2.42.3
 
 > **Before you delete**　Review the entries and verify with your PIN or biometrics. A change of search, type or date clears the selection.
 >
@@ -135,7 +143,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.42.3-pilot/Keesa-2.42.3-Harbour-Guard-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.43.0-pilot/Keesa-2.43.0-Steady-Currents-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
