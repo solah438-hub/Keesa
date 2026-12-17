@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.47.0-pilot/Keesa-2.47.0-Safe-Anchorage-pilot.apk"><img alt="Download Keesa 2.47.0 APK" src="https://img.shields.io/badge/Download_APK-2.47.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.47.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Safe_Anchorage-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.48.0-pilot/Keesa-2.48.0-Reef-Watch-pilot.apk"><img alt="Download Keesa 2.48.0 APK" src="https://img.shields.io/badge/Download_APK-2.48.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.48.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Reef_Watch-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,11 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Safe Anchorage  ·  2.47.0
+### Reef Watch  ·  2.48.0
+
+Reef Watch adds pre-release checks for onboarding, agreement controls and Ledger date filters. It also compares data before and after an upgrade and measures launch and theme rendering on test devices. These checks run during development. No new permissions or setup are required.
+
+#### Previously in Safe Anchorage  ·  2.47.0
 
 > **Check your backup**　Open Settings → Backups & data → Encrypted vault backup. Keesa reads back the encrypted file when the storage provider allows it.
 >
@@ -177,7 +181,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.47.0-pilot/Keesa-2.47.0-Safe-Anchorage-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.48.0-pilot/Keesa-2.48.0-Reef-Watch-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
