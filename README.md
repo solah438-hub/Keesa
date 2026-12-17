@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.45.0-pilot/Keesa-2.45.0-Island-Canvas-pilot.apk"><img alt="Download Keesa 2.45.0 APK" src="https://img.shields.io/badge/Download_APK-2.45.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.45.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Island_Canvas-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.46.0-pilot/Keesa-2.46.0-Connected-Shores-pilot.apk"><img alt="Download Keesa 2.46.0 APK" src="https://img.shields.io/badge/Download_APK-2.46.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.46.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Connected_Shores-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,17 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Island Canvas  ·  2.45.0
+### Connected Shores  ·  2.46.0
+
+> **Review bank alerts**　Separate ready alerts from messages that still need attention. Check the selected group before dismissing alerts.
+>
+> **Check shared changes**　Open Together → Sync & conflicts to see what’s pending, review conflicting edits and retry a sync.
+>
+> **Plan the next seven days**　See upcoming payments and target dates in Friends & Family and Goal Vaults. Find partially repaid loans or completed goals still holding funds.
+>
+> **Look back**　Compare the last 7 or 30 days in Spending Compass with the preceding window.
+
+#### Also in Island Canvas  ·  2.45.0
 
 > **From the reef to the workshop**　All 16 Living Themes have refreshed illustrations. Look for the sails on Dhoani, cowries at the water’s edge on Boli and a lagoon framed by Palm Canopy.
 >
@@ -159,7 +169,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.45.0-pilot/Keesa-2.45.0-Island-Canvas-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.46.0-pilot/Keesa-2.46.0-Connected-Shores-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
