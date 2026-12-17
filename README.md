@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.44.0-pilot/Keesa-2.44.0-Clear-Passage-pilot.apk"><img alt="Download Keesa 2.44.0 APK" src="https://img.shields.io/badge/Download_APK-2.44.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.44.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Clear_Passage-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.45.0-pilot/Keesa-2.45.0-Island-Canvas-pilot.apk"><img alt="Download Keesa 2.45.0 APK" src="https://img.shields.io/badge/Download_APK-2.45.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.45.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Island_Canvas-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,15 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Clear Passage  ·  2.44.0
+### Island Canvas  ·  2.45.0
+
+> **From the reef to the workshop**　All 16 Living Themes have refreshed illustrations. Look for the sails on Dhoani, cowries at the water’s edge on Boli and a lagoon framed by Palm Canopy.
+>
+> **Explore the collection**　Open Settings → Keesa Personalization Studio → Appearance & Themes. Preview a Living Theme and choose whether the illustration moves.
+>
+> **Keep your setup**　Existing illustrations update in place. Your saved motion settings, Signature Themes, solid backgrounds and uploaded photos stay as selected.
+
+#### Also in Clear Passage  ·  2.44.0
 
 > **Find a payment**　Tap the magnifying glass on Home. Combine a title with an account, category or beneficiary name. Archived results carry a label.
 >
@@ -151,7 +159,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.44.0-pilot/Keesa-2.44.0-Clear-Passage-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.45.0-pilot/Keesa-2.45.0-Island-Canvas-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
