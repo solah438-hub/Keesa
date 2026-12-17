@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.46.0-pilot/Keesa-2.46.0-Connected-Shores-pilot.apk"><img alt="Download Keesa 2.46.0 APK" src="https://img.shields.io/badge/Download_APK-2.46.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
-  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.46.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Connected_Shores-F1C788?style=for-the-badge&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/download/v2.47.0-pilot/Keesa-2.47.0-Safe-Anchorage-pilot.apk"><img alt="Download Keesa 2.47.0 APK" src="https://img.shields.io/badge/Download_APK-2.47.0-17655D?style=for-the-badge&logo=android&logoColor=white&labelColor=103A40"></a>
+  <a href="https://github.com/solah438-hub/Keesa/releases/tag/v2.47.0-pilot"><img alt="Read the pilot release notes" src="https://img.shields.io/badge/Pilot-Safe_Anchorage-F1C788?style=for-the-badge&labelColor=103A40"></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,15 @@
 | Keep an everyday ledger on your phone. Set budgets, reserve savings and reconcile payments. | Plan with a partner in a separate shared workspace. Keep private accounts and records to yourself. | Move travel money into Journey wallets, exchange currencies and track what comes home. |
 | [Everyday tools](#everyday-tools) | [Shared finances](#keesa-together) | [Journey guide](#keesa-roam) |
 
-### Connected Shores  ·  2.46.0
+### Safe Anchorage  ·  2.47.0
+
+> **Check your backup**　Open Settings → Backups & data → Encrypted vault backup. Keesa reads back the encrypted file when the storage provider allows it.
+>
+> **Review before replacing**　Choose Check or restore to inspect the included counts. Close the preview to leave your records untouched.
+>
+> **Recover Personal records**　Save a separate current copy first. Continuing requires the current Keesa PIN. Reviews expire after five minutes and the file is checked again before replacement.
+
+#### Also in Connected Shores  ·  2.46.0
 
 > **Review bank alerts**　Separate ready alerts from messages that still need attention. Check the selected group before dismissing alerts.
 >
@@ -169,7 +177,7 @@ Delete an empty Journey or archive one with financial history. Travel cash stays
 ## Install a pilot
 
 1. **Already using Keesa?** Open **Settings → About Keesa → Check for updates**. Both Together partners should update for consistent refund handling.
-2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.46.0-pilot/Keesa-2.46.0-Connected-Shores-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
+2. **Installing manually?** [Download the signed Android APK](https://github.com/solah438-hub/Keesa/releases/download/v2.47.0-pilot/Keesa-2.47.0-Safe-Anchorage-pilot.apk) and follow Android’s prompts. Install over the existing app. Keep your current installation and its data in place.
 3. **After installation** open **What's New** for the full changelog. For step-by-step instructions, visit **Settings → Help & FAQ**.
 
 <details>
